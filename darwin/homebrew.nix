@@ -77,6 +77,7 @@
     casks = [
       # Editors / IDEs
       "zed" # Goated text editor fr
+      "neovide-app" # Neovim, but with a window
 
       # Terminal
       "ghostty" # GPU-accelerated terminal
