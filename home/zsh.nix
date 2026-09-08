@@ -1,6 +1,11 @@
 { config, pkgs, ... }:
 
 {
+  # Homebrew on PATH for every zsh, including the non-interactive login shells
+  # GUI apps (Neovide.app etc.) spawn. Lands in ~/.zshenv via hm-session-vars;
+  # initContent below still prepends it for interactive shells.
+  home.sessionPath = [ "/opt/homebrew/bin" "/opt/homebrew/sbin" ];
+
   programs.zsh = {
     enable = true;
 
