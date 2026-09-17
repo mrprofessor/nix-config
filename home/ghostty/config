@@ -1,11 +1,11 @@
 # Ghostty configuration
 # https://ghostty.org/docs/config/reference
 
-font-size = 18
+font-size = 16
 window-decoration = true
 macos-titlebar-style = tabs
 window-save-state = always
-theme = dark:Box, light:Adwaita
+theme = dark:Box, light:Bluloco Light
 #theme = dark:Box, light:Monokai Pro Light Sun
 
 
@@ -14,6 +14,11 @@ keybind = cmd+backspace=esc:w
 
 # Fix Shift+Enter sending ~13 instead of newline
 keybind = shift+enter=text:\x0a
+
+# Ctrl+L clears the screen and the scrollback, not just the visible screen
+# like zsh's clear-screen widget. performable: hands the key through to
+# alternate-screen apps (nvim) instead of swallowing it.
+keybind = performable:ctrl+l=clear_screen
 
 confirm-close-surface = false
 
