@@ -38,73 +38,69 @@
     brews = [
       # Languages / runtimes
       "go"
-      "uv" # Python package manager
-      "nvm" # Node Version Manager
-      "hugo" # Static blogging tool
+      "uv"                                  # Python package manager
+      "nvm"                                 # Node Version Manager
+      "hugo"                                # Static blogging tool
 
       # Shell / CLI utilities
-      "jq"
-      "ripgrep" # Faster grep
-      "terminal-notifier" # Native macOS notifications
-      "herdr" # Agentic tmux
+      "jq"                                  # JSON viewer
+      "ripgrep"                             # Faster grep
+      "terminal-notifier"                   # macOS notifications
+      "herdr"                               # Way better tmux
 
       # Dev / DevOps
-      "gh" # GitHub CLI
-      "podman" # Docker but nicer
-      "azure-cli" # Talk to azure cloud
-      "atlassian/acli/acli" # Atlassian client
-      "ariga/tap/atlas" # Atlas-go
+      "gh"                                  # GitHub CLI
+      "podman"                              # Docker but secure
+      "azure-cli"                           # Talk to ms cloud
+      "atlassian/acli/acli"                 # Atlassian client for clankers
+      "ariga/tap/atlas"                     # Work made me install it
 
       # Editors. home/neovim.nix leans on nvim being on PATH.
-      "neovim"
+      "neovim"                              # Umm vim but better
 
       # Media / Misc
-      "mpv" # Emacs multimedia
-      "pngpaste" # Paste images from clipboard
-      "typst" # Latex but better
+      "mpv"                                 # Emacs multimedia
+      "pngpaste"                            # Paste images from clipboard
+      "typst"                               # Latex but better
 
       # Emacs. No args: the formula hardcodes --with-native-compilation=aot,
-      # and the icon is picked in home/emacs-plus/build.yml, which the formula
-      # reads directly. There is no CLI flag for it.
+      # and the icon is picked in home/emacs-plus/build.yml,
+      # which the formula reads directly. There is no CLI flag for it.
       "d12frosted/emacs-plus/emacs-plus@30"
-
-      # Found installed but undeclared when cleanup was switched on. Declared
-      # so nothing vanished by surprise; delete a line and dws removes it.
-      "glow" # Markdown in the terminal
     ];
 
     # GUI apps via casks
     casks = [
       # Editors / IDEs
-      "zed" # Goated text editor fr
-      "neovide-app" # Neovim, but with a window
+      "zed"                                 # Goated text editor fr
 
       # Terminal
-      "ghostty" # GPU-accelerated terminal
+      "ghostty"                             # GPU-accelerated terminal
 
       # AI / Coding tools<D-s>
-      "claude-code@latest" # Claude CLI (fast-updating channel)
-      "codex" # OpenAI Codex CLI
-      "steipete/tap/codexbar" # Usage bar
+      "claude-code@latest"                  # Claude CLI
+      "steipete/tap/codexbar"               # Clanker usage bar
 
       # Browsers
-      "brave-browser"
+      "brave-browser"                       # Chromium shromium
 
       # Containers / DevOps
-      "freelens" # K8s IDE
-      "orbstack" # I keep coming back to orbs
+      "freelens"                            # K8s (ELectron) IDE
+
+      # Database viewer
+      "dbeaver-community"                   # Love them diagrams
 
       # API / Dev tools
-      "bruno" # Postman alternative
+      "bruno"                               # Not Postman
 
       # Productivity / Communication
-      "raycast"
-      "obsidian"
-      "discord"
-      "microsoft-teams"
+      "raycast"                             # Better Cmd+Space
+      "obsidian"                            # Life in markdown
+      "discord"                             # Eww
+      "microsoft-teams"                     # Eww X 2
 
       # Window management
-      "nikitabobko/tap/aerospace" # MacOS windows manager
+      "nikitabobko/tap/aerospace"           # MacOS windows manager
     ];
 
     # Automatically update homebrew and upgrade packages
