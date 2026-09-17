@@ -27,6 +27,7 @@ Edit the source at `~/.config/home-manager/home/agents/AGENTS.md`, then run
 ## Language
 
 - AVOID EM-DASHES LIKE PLAGUE.
+- Write in plain English. Short sentences, common words, one idea per sentence.
 
 ## Brevity
 
