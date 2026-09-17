@@ -4,6 +4,11 @@
 # It's not necessary to copy all keys to your config.
 # If the key is missing in your config, "default-config.toml" will serve as a fallback
 
+# Config schema version. 2 stops inferring persistent workspaces from the
+# alt-N bindings below and wants them listed. Same nine as before.
+config-version = 2
+persistent-workspaces = ["1", "2", "3", "4", "5", "6", "7", "8", "9"]
+
 # You can use it to add commands that run after login to macOS user session.
 # 'start-at-login' needs to be 'true' for 'after-login-command' to work
 # Available commands: https://nikitabobko.github.io/AeroSpace/commands
@@ -81,9 +86,9 @@ outer.right = 5
 2 = ['secondary', 'LS27', 'built-in']        # Ghostty / iTerm / Wez   -> left vertical
 3 = ['main', 'LS27', 'built-in']             # Emacs / Xcode           -> right horizontal
 4 = ['main', 'LS27', 'built-in']             # Preview / iBooks / DjVu -> right horizontal
-5 = ['main', 'LS27', 'built-in']             # Zed                     -> right horizontal
-6 = ['main', 'LS27', 'built-in']             # Codex / Obsidian / Bruno / Freelens -> right horizontal
-7 = ['main', 'LS27', 'built-in']             # VSCode / Music          -> right horizontal
+5 = ['main', 'LS27', 'built-in']             # Zed / Bruno / Obsidian / Freelens -> right horizontal
+6 = ['main', 'LS27', 'built-in']             # DBeaver / TablePlus / Music -> right horizontal
+7 = ['main', 'LS27', 'built-in']             # Codex / Claude          -> right horizontal
 8 = ['secondary', 'LS27', 'built-in']        # Slack / Teams           -> left vertical
 9 = ['main', 'LS27', 'built-in']             # Discord                 -> right horizontal
 
@@ -208,6 +213,10 @@ if.app-id = 'com.apple.dt.Xcode'
 run = "move-node-to-workspace 3"
 
 [[on-window-detected]]
+if.app-id = 'dev.zed.Zed'
+run = "move-node-to-workspace 5"
+
+[[on-window-detected]]
 if.app-id = 'dev.rudderless.raft'
 run = "move-node-to-workspace 4"
 
@@ -220,45 +229,37 @@ if.app-id = 'com.apple.iBooksX'
 run = "move-node-to-workspace 4"
 
 [[on-window-detected]]
-if.app-id = 'com.firmshell.djvureaderfs'
-run = "move-node-to-workspace 4"
-
-[[on-window-detected]]
-if.app-id = 'dev.zed.Zed'
-run = "move-node-to-workspace 5"
-
-# OpenAI Codex
-[[on-window-detected]]
-if.app-id = 'com.openai.codex'
-run = "move-node-to-workspace 6"
-
-[[on-window-detected]]
-if.app-id = 'com.anthropic.claudefordesktop '
-run = "move-node-to-workspace 6"
-
-[[on-window-detected]]
 if.app-id = 'com.usebruno.app'
-run = "move-node-to-workspace 6"
+run = "move-node-to-workspace 5"
 
 [[on-window-detected]]
 if.app-id = 'md.obsidian'
-run = "move-node-to-workspace 6"
+run = "move-node-to-workspace 5"
 
 [[on-window-detected]]
 if.app-id = 'app.freelens.Freelens'
+run = "move-node-to-workspace 5"
+
+[[on-window-detected]]
+if.app-id = 'org.jkiss.dbeaver.core.product'
 run = "move-node-to-workspace 6"
 
 [[on-window-detected]]
-if.app-id = 'com.microsoft.VSCode'
-run = "move-node-to-workspace 7"
+if.app-id = 'com.tinyapp.TablePlus'
+run = ["move-node-to-workspace 6", "layout floating"]
 
 # Music/Multimedia
 [[on-window-detected]]
 if.app-id = 'com.apple.Music'
+run = "move-node-to-workspace 6"
+
+# OpenAI Codex
+[[on-window-detected]]
+if.app-id = 'com.openai.codex'
 run = "move-node-to-workspace 7"
 
 [[on-window-detected]]
-if.app-id = 'com.Eltima.ElmediaPlayer'
+if.app-id = 'com.anthropic.claudefordesktop '
 run = "move-node-to-workspace 7"
 
 [[on-window-detected]]
@@ -272,3 +273,4 @@ run = "move-node-to-workspace 8"
 [[on-window-detected]]
 if.app-id = 'com.hnc.Discord'
 run = "move-node-to-workspace 9"
+
