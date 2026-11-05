@@ -29,11 +29,11 @@ in
     package = null;
 
     # Global user memory -> ~/.claude/CLAUDE.md (read-only Nix symlink).
-    # The source is shared with Codex and other agent CLIs via ~/.agents.
+    # The source is shared with other agent CLIs via ~/.agents.
     memory.source = ./agents/AGENTS.md;
 
     # Personal skills -> ~/.claude/skills/<name>/. Sourced from the single
-    # list in home/agents/skills.nix (shared with Codex). Obsidian skills are
+    # list in home/agents/skills.nix. Obsidian skills are
     # vendored from kepano/obsidian-skills (MIT; see OBSIDIAN-SKILLS-LICENSE.txt).
     skills = sharedSkills;
   };

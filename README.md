@@ -54,7 +54,7 @@ to monitors.
 | 3  | Emacs, Xcode |
 | 4  | Preview, iBooks, DjVu, Raft |
 | 5  | Zed |
-| 6  | Codex, Claude, Bruno, Obsidian, Freelens |
+| 6  | Claude, Bruno, Obsidian, Freelens |
 | 7  | VSCode, Music, Elmedia |
 | 8  | Slack, Teams |
 | 9  | Discord |

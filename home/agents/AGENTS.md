@@ -3,8 +3,8 @@
 - AVOID EM-DASHES LIKE PLAGUE.
 
 Edit the source at `~/.config/home-manager/home/agents/AGENTS.md`, then run
-`hms`. The live `~/.agents/AGENTS.md`, `~/.codex/AGENTS.md`, and
-`~/.claude/CLAUDE.md` are read-only Nix symlinks, do not edit them directly.
+`hms`. The live `~/.agents/AGENTS.md` and `~/.claude/CLAUDE.md` are read-only
+Nix symlinks, do not edit them directly.
 
 ## Environment
 
@@ -15,9 +15,9 @@ Edit the source at `~/.config/home-manager/home/agents/AGENTS.md`, then run
 ## Agent setup
 
 - Prefer shared agent configuration in `~/.agents`.
-- Personal skills are defined once in `home/agents/skills/` and deployed by Nix to each tool (`~/.claude/skills`, `~/.codex/skills`).
+- Personal skills are defined once in `home/agents/skills/` and deployed by Nix to `~/.claude/skills`.
 - If a project does not have a `.agents` folder, check `.claude` for older Claude-specific skills, commands, agents, hooks, or project guidance before assuming no agent setup exists.
-- Keep tool runtime state in the tool-specific directory: `~/.codex`, `~/.claude`, etc.
+- Keep tool runtime state in the tool-specific directory: `~/.claude`, etc.
 
 ## Orchestration
 
@@ -40,8 +40,8 @@ Edit the source at `~/.config/home-manager/home/agents/AGENTS.md`, then run
 
 ## Commit strategies
 
-- NEVER add Claude or Codex as a co-author.
-- NEVER add "Generated with Claude Code" (or any Claude/Codex attribution) to GitHub PR descriptions or commit messages.
+- NEVER add Claude or any other agent as a co-author.
+- NEVER add "Generated with Claude Code" (or any agent attribution) to GitHub PR descriptions or commit messages.
 
 
 - AVOID EM-DASHES LIKE PLAGUE.

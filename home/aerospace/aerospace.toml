@@ -88,7 +88,7 @@ outer.right = 5
 4 = ['main', 'LS27', 'built-in']             # Preview / iBooks / DjVu -> right horizontal
 5 = ['main', 'LS27', 'built-in']             # Zed / Bruno / Obsidian / Freelens -> right horizontal
 6 = ['main', 'LS27', 'built-in']             # DBeaver / TablePlus / Music -> right horizontal
-7 = ['main', 'LS27', 'built-in']             # Codex / Claude          -> right horizontal
+7 = ['main', 'LS27', 'built-in']             # Claude                  -> right horizontal
 8 = ['secondary', 'LS27', 'built-in']        # Slack / Teams           -> left vertical
 9 = ['main', 'LS27', 'built-in']             # Discord                 -> right horizontal
 
@@ -252,11 +252,6 @@ run = ["move-node-to-workspace 6", "layout floating"]
 [[on-window-detected]]
 if.app-id = 'com.apple.Music'
 run = "move-node-to-workspace 6"
-
-# OpenAI Codex
-[[on-window-detected]]
-if.app-id = 'com.openai.codex'
-run = "move-node-to-workspace 7"
 
 [[on-window-detected]]
 if.app-id = 'com.anthropic.claudefordesktop '
