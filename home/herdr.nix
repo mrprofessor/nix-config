@@ -1,5 +1,9 @@
 { config, pkgs, ... }:
 
 {
-  xdg.configFile."herdr/config.toml".source = ./herdr/config.toml;
+  # Herdr app (herdr-app). Live files: the app reloads them on change.
+  xdg.configFile."herdr-app/settings.json".source = ./herdr-app/settings.json;
+  xdg.configFile."herdr-app/keys.json".source = ./herdr-app/keys.json;
+  xdg.configFile."herdr-app/themes/dracula.json".source = ./herdr-app/themes/dracula.json;
+  xdg.configFile."herdr-app/themes/catppuccin-latte.json".source = ./herdr-app/themes/catppuccin-latte.json;
 }

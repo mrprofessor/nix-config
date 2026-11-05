@@ -1,0 +1,11 @@
+{
+  "zoom": 1,
+  "font": "JetBrains Mono",
+  "sounds": {
+    "enabled": true
+  },
+  "theme": {
+    "light": "catppuccin-latte",
+    "dark": "dracula"
+  }
+}

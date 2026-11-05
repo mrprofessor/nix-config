@@ -46,7 +46,6 @@
       "jq"                                  # JSON viewer
       "ripgrep"                             # Faster grep
       "terminal-notifier"                   # macOS notifications
-      "herdr"                               # Way better tmux
 
       # Dev / DevOps
       "gh"                                  # GitHub CLI
