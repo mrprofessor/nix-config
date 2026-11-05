@@ -87,7 +87,7 @@ outer.right = 5
 3 = ['main', 'LS27', 'built-in']             # Emacs / Xcode           -> right horizontal
 4 = ['main', 'LS27', 'built-in']             # Preview / iBooks / DjVu -> right horizontal
 5 = ['main', 'LS27', 'built-in']             # Zed / Bruno / Obsidian / Freelens -> right horizontal
-6 = ['main', 'LS27', 'built-in']             # DBeaver / TablePlus / Music -> right horizontal
+6 = ['main', 'LS27', 'built-in']             # DBeaver / TablePro / Music -> right horizontal
 7 = ['main', 'LS27', 'built-in']             # Claude                  -> right horizontal
 8 = ['secondary', 'LS27', 'built-in']        # Slack / Teams           -> left vertical
 9 = ['main', 'LS27', 'built-in']             # Discord                 -> right horizontal
@@ -190,19 +190,15 @@ run = "move-node-to-workspace 1"
 
 [[on-window-detected]]
 if.app-id = 'com.brave.Browser'
-run = "move-node-to-workspace 1"
-
-[[on-window-detected]]
-if.app-id = 'com.googlecode.iterm2'
-run = "move-node-to-workspace 2"
-
-[[on-window-detected]]
-if.app-id = 'com.github.wez.wezterm'
-run = "move-node-to-workspace 2"
+run = "move-node-to-workspace 10"
 
 [[on-window-detected]]
 if.app-id = 'com.mitchellh.ghostty'
 run = ["move-node-to-workspace 2", "layout floating"]
+
+[[on-window-detected]]
+if.app-id = 'dev.herdr.app'
+run = ["move-node-to-workspace 2"]
 
 [[on-window-detected]]
 if.app-id = 'org.gnu.Emacs'
@@ -214,7 +210,7 @@ run = "move-node-to-workspace 3"
 
 [[on-window-detected]]
 if.app-id = 'dev.zed.Zed'
-run = "move-node-to-workspace 5"
+run = "move-node-to-workspace 3"
 
 [[on-window-detected]]
 if.app-id = 'dev.rudderless.raft'
@@ -241,16 +237,16 @@ if.app-id = 'app.freelens.Freelens'
 run = "move-node-to-workspace 5"
 
 [[on-window-detected]]
-if.app-id = 'org.jkiss.dbeaver.core.product'
+if.app-id = 'com.TablePro'
 run = "move-node-to-workspace 6"
-
-[[on-window-detected]]
-if.app-id = 'com.tinyapp.TablePlus'
-run = ["move-node-to-workspace 6", "layout floating"]
 
 # Music/Multimedia
 [[on-window-detected]]
 if.app-id = 'com.apple.Music'
+run = "move-node-to-workspace 6"
+
+[[on-window-detected]]
+if.app-id = 'com.westbridge.stremio5-mac'
 run = "move-node-to-workspace 6"
 
 [[on-window-detected]]
@@ -259,7 +255,7 @@ run = "move-node-to-workspace 7"
 
 [[on-window-detected]]
 if.app-id = 'com.microsoft.teams2'
-run = "move-node-to-workspace 8"
+run = "move-node-to-workspace 7"
 
 [[on-window-detected]]
 if.app-id = 'com.tinyspeck.slackmacgap'
