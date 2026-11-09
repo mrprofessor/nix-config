@@ -17,6 +17,7 @@
       "atlassian/acli"
       "ariga/homebrew-tap"
       "d12frosted/emacs-plus"
+      "nolight132/tap"
     ];
 
     # Homebrew 6 turned on HOMEBREW_REQUIRE_TAP_TRUST, so it refuses to load
@@ -32,6 +33,7 @@
       tap "ariga/homebrew-tap", trusted: true
       tap "steipete/tap", trusted: true
       tap "d12frosted/emacs-plus", trusted: true
+      tap "nolight132/tap", trusted: true
     '';
 
     # CLI tools via brew
@@ -93,9 +95,13 @@
       # API / Dev tools
       "bruno"                               # Not Postman
 
+      # Networking
+      "tailscale-app"                       # Reach this Mac from anywhere
+
       # Productivity / Communication
       "raycast"                             # Better Cmd+Space
       "obsidian"                            # Life in markdown
+      "nolight132/tap/sonora"               # Music streaming client
       "discord"                             # Eww
       "microsoft-teams"                     # Eww X 2
 

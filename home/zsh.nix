@@ -1,10 +1,15 @@
 { config, pkgs, ... }:
 
 {
-  # Homebrew on PATH for every zsh, including the non-interactive login shells
-  # GUI apps spawn. Lands in ~/.zshenv via hm-session-vars;
-  # initContent below still prepends it for interactive shells.
-  home.sessionPath = [ "/opt/homebrew/bin" "/opt/homebrew/sbin" ];
+  # Homebrew and ~/.local/bin on PATH for every zsh, including the
+  # non-interactive shells GUI apps and SSH commands spawn (the Herdr iOS app
+  # needs herdr-core from ~/.local/bin). Lands in ~/.zshenv via hm-session-vars;
+  # initContent below still prepends them for interactive shells.
+  home.sessionPath = [
+    "/opt/homebrew/bin"
+    "/opt/homebrew/sbin"
+    "${config.home.homeDirectory}/.local/bin"
+  ];
 
   programs.zsh = {
     enable = true;
