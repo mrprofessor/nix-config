@@ -18,6 +18,7 @@
       "ariga/homebrew-tap"
       "d12frosted/emacs-plus"
       "nolight132/tap"
+      "kevengoncalves/tap"
     ];
 
     # Homebrew 6 turned on HOMEBREW_REQUIRE_TAP_TRUST, so it refuses to load
@@ -34,6 +35,7 @@
       tap "steipete/tap", trusted: true
       tap "d12frosted/emacs-plus", trusted: true
       tap "nolight132/tap", trusted: true
+      tap "kevengoncalves/tap", trusted: true
     '';
 
     # CLI tools via brew
@@ -48,6 +50,7 @@
       "jq"                                  # JSON viewer
       "ripgrep"                             # Faster grep
       "terminal-notifier"                   # macOS notifications
+      "kevengoncalves/tap/lig"              # IDE-style autocomplete popup
 
       # Dev / DevOps
       "gh"                                  # GitHub CLI
