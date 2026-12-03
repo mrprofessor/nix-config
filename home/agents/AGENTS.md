@@ -21,8 +21,8 @@ Nix symlinks, do not edit them directly.
 
 ## Orchestration
 
-- When `HERDR_ENV=1`, use `orca-skill` by default for non-trivial tasks that benefit from delegation, parallel work, review, or independent validation.
-- Only the top-level agent orchestrates. Orca workers must complete their bounded assignment and must not recursively spawn agents unless explicitly authorized.
+- Inside Herdr (`HC_TERMINAL_ID` is set), use the `hc-orchestrate` skill by default for non-trivial tasks that benefit from delegation, parallel work, review, or independent validation.
+- Only the top-level agent orchestrates. hc workers must complete their bounded assignment and must not recursively spawn agents unless explicitly authorized.
 
 ## Language
 
