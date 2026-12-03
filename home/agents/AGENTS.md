@@ -1,10 +1,7 @@
 # Global guidance
 
-- AVOID EM-DASHES LIKE PLAGUE.
-
-Edit the source at `~/.config/home-manager/home/agents/AGENTS.md`, then run
-`hms`. The live `~/.agents/AGENTS.md` and `~/.claude/CLAUDE.md` are read-only
-Nix symlinks, do not edit them directly.
+- Edit the source at `~/.config/home-manager/home/agents/AGENTS.md`, then run `hms`. 
+- The live `~/.agents/AGENTS.md` and `~/.claude/CLAUDE.md` are read-only Nix symlinks, do not edit them directly.
 
 ## Environment
 
@@ -16,12 +13,12 @@ Nix symlinks, do not edit them directly.
 
 - Prefer shared agent configuration in `~/.agents`.
 - Personal skills are defined once in `home/agents/skills/` and deployed by Nix to `~/.claude/skills`.
-- If a project does not have a `.agents` folder, check `.claude` for older Claude-specific skills, commands, agents, hooks, or project guidance before assuming no agent setup exists.
+- If a project does not have a `.agents` folder, check `.claude` for older agent settings.
 - Keep tool runtime state in the tool-specific directory: `~/.claude`, etc.
 
 ## Orchestration
 
-- Inside Herdr (`HC_TERMINAL_ID` is set), use the `hc-orchestrate` skill by default for non-trivial tasks that benefit from delegation, parallel work, review, or independent validation.
+- Use the `hc-orchestrate` skill by default for non-trivial tasks that benefit from delegation, parallel work, review, or independent validation.
 - Only the top-level agent orchestrates. hc workers must complete their bounded assignment and must not recursively spawn agents unless explicitly authorized.
 
 ## Language
@@ -42,6 +39,5 @@ Nix symlinks, do not edit them directly.
 
 - NEVER add Claude or any other agent as a co-author.
 - NEVER add "Generated with Claude Code" (or any agent attribution) to GitHub PR descriptions or commit messages.
-
 
 - AVOID EM-DASHES LIKE PLAGUE.
