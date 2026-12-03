@@ -7,8 +7,10 @@ in
 {
   # Config-only management of Claude Code.
   #
-  # The binary itself stays on Homebrew (claude-code@latest cask) so it tracks
-  # upstream releases with no Nix lag -- hence `package = null`.
+  # The binary is not managed here: it comes from the native installer
+  # (curl -fsSL https://claude.ai/install.sh | bash), lives in ~/.local/bin and
+  # updates itself, so it tracks upstream releases with no Nix or Homebrew lag
+  # -- hence `package = null`.
   #
   # settings.json is intentionally NOT managed here: Claude Code rewrites it at
   # runtime (/model, /effort, /config, theme toggles), and the module would make

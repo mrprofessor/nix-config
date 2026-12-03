@@ -82,7 +82,6 @@
       "ghostty"                             # GPU-accelerated terminal
 
       # AI / Coding tools<D-s>
-      "claude-code@latest"                  # Claude CLI
       # Clanker usage bar. brew bundle batches casks into one `brew install`
       # without --cask, and steipete/tap also ships a *formula* named codexbar,
       # so brew installs that and cleanup deletes it. Any cask arg forces the
